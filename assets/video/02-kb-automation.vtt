@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.040
+Filing one KB article used to take four manual steps.
+
+00:00:04.090 --> 00:00:07.270
+Now I pick a category, and the code fills in.
+
+00:00:07.930 --> 00:00:11.254
+A Python script drafts the article from a case note.
+
+00:00:11.770 --> 00:00:13.640
+A person approves it.
+
+00:00:13.690 --> 00:00:17.480
+Then it files itself: the article, the index row, the email.
+
+00:00:17.530 --> 00:00:22.006
+Over 100 articles drafted, over 210 entries filed.

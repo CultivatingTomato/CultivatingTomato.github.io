@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.862
+Here's a sample case note. Good fix, messy note.
+
+00:00:05.050 --> 00:00:09.646
+My QA check scores it 85, and flags the missing hypothesis.
+
+00:00:09.850 --> 00:00:13.630
+Then it rewrites the note into the four sections QA looks for.
+
+00:00:14.650 --> 00:00:20.422
+In July's audits, my ticket average went from 94.3 to 96.6 percent.

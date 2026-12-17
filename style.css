@@ -332,3 +332,10 @@ dd { color: var(--ink); }
   .js .reveal { opacity: 0; transform: translateY(12px); transition: opacity 400ms ease, transform 400ms ease; }
   .js .reveal.is-in { opacity: 1; transform: none; }
 }
+
+/* ============ Demo videos ============ */
+.shot .demo {
+  display: block; width: 100%; aspect-ratio: 16 / 9; height: auto;
+  background: var(--ink); border: 1px solid var(--rule); border-radius: 8px;
+  box-shadow: 0 1px 0 var(--rule), 0 18px 40px -28px rgba(26, 26, 23, 0.35);
+}

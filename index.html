@@ -87,25 +87,11 @@
         </div>
 
         <figure class="shot">
-          <div class="mock" role="img" aria-label="Mockup of the knowledge base index. Articles are grouped by support tier, L1 to Internal, and each shows its tier and the date it was last reviewed. Sample data.">
-            <div class="mock-bar"><span></span><span></span><span></span><p>Knowledge base · Index</p></div>
-            <div class="mock-body">
-              <ul class="mock-tiers">
-                <li class="is-active">L1</li><li>L1.5</li><li>L2</li><li>L3</li><li>Internal</li>
-              </ul>
-              <div class="mock-main">
-                <div class="mock-search">Search “docking”</div>
-                <ul class="mock-list">
-                  <li><span class="t">Robot not docking: first checks</span><span class="tag">L1</span><span class="d">Reviewed 2 Dec</span></li>
-                  <li><span class="t">Elevator call times out</span><span class="tag">L1</span><span class="d">Reviewed 28 Nov</span></li>
-                  <li><span class="t">Robot shows offline in portal</span><span class="tag">L1</span><span class="d">Reviewed 21 Nov</span></li>
-                  <li><span class="t">Door does not open on approach</span><span class="tag">L1</span><span class="d">Reviewed 14 Nov</span></li>
-                  <li><span class="t">Battery not charging overnight</span><span class="tag">L1</span><span class="d">Reviewed 9 Nov</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <figcaption>Sample data. Shows the layout, not real articles.</figcaption>
+          <video class="demo" controls preload="none" playsinline poster="assets/video/01-kb-portal.jpg" aria-label="Demo video of my KB portal: the dashboard with 267 articles, browsing by topic and tier, and the year-to-date and monthly reports.">
+            <source src="assets/video/01-kb-portal.mp4" type="video/mp4">
+            <track kind="captions" src="assets/video/01-kb-portal.vtt" srclang="en" label="English">
+          </video>
+          <figcaption>Demo, 31 seconds. My real KB portal, with colleague names blurred.</figcaption>
         </figure>
 
         <dl class="project-facts">
@@ -153,14 +139,11 @@
         </div>
 
         <figure class="shot">
-          <ol class="flow" aria-label="How a KB article moves through the pipeline">
-            <li><span class="flow-k">In</span>Slack thread, case notes or a Confluence page</li>
-            <li><span class="flow-k">Draft</span>Script writes it in the house format</li>
-            <li><span class="flow-k">Check</span>KB number collision check and tier prefix</li>
-            <li><span class="flow-k">Review</span>A subject owner proofs it</li>
-            <li><span class="flow-k">Out</span>Published to Confluence and indexed</li>
-          </ol>
-          <figcaption>The pipeline, step by step.</figcaption>
+          <video class="demo" controls preload="none" playsinline poster="assets/video/02-kb-automation.jpg" aria-label="Demo video following one sample KB article from the entry portal, through a drafted article and review, to the index sheet and update email.">
+            <source src="assets/video/02-kb-automation.mp4" type="video/mp4">
+            <track kind="captions" src="assets/video/02-kb-automation.vtt" srclang="en" label="English">
+          </video>
+          <figcaption>Demo, 25 seconds. Sample data.</figcaption>
         </figure>
 
         <dl class="project-facts">
@@ -208,20 +191,11 @@
         </div>
 
         <figure class="shot">
-          <div class="mock mock-qa" role="img" aria-label="Mockup of a QA check result. Four sections are checked: Issue, Actions taken and Next steps pass, Hypothesis is flagged as missing. Sample score 85 out of 100.">
-            <div class="mock-bar"><span></span><span></span><span></span><p>QA check · sample note</p></div>
-            <div class="qa">
-              <div class="qa-score"><span class="qa-num">85</span><span class="qa-of">/ 100</span></div>
-              <ul class="qa-list">
-                <li><span>Issue</span><span class="ok">Pass</span></li>
-                <li><span>Actions taken</span><span class="ok">Pass</span></li>
-                <li><span>Hypothesis</span><span class="miss">Missing keyword</span></li>
-                <li><span>Next steps</span><span class="ok">Pass</span></li>
-              </ul>
-              <p class="qa-note">Rewrite ready: 4-section template</p>
-            </div>
-          </div>
-          <figcaption>Sample result. Not a real case.</figcaption>
+          <video class="demo" controls preload="none" playsinline poster="assets/video/03-qa-check.jpg" aria-label="Demo video: a sample case note is scored 85 out of 100, rewritten into four sections, then my July 2026 QA numbers.">
+            <source src="assets/video/03-qa-check.mp4" type="video/mp4">
+            <track kind="captions" src="assets/video/03-qa-check.vtt" srclang="en" label="English">
+          </video>
+          <figcaption>Demo, 24 seconds. Sample note, real QA numbers.</figcaption>
         </figure>
 
         <dl class="project-facts">
@@ -267,21 +241,11 @@
         </div>
 
         <figure class="shot">
-          <div class="mock" role="img" aria-label="Mockup of the site dashboard: a table of sample sites with columns for type, network, elevator and status. Sample data.">
-            <div class="mock-bar"><span></span><span></span><span></span><p>Site masterlist</p><kbd class="mock-kbd">Ctrl K</kbd></div>
-            <div class="mock-table-wrap">
-              <table class="mock-table">
-                <thead><tr><th>Site</th><th>Type</th><th>Network</th><th>Elevator</th><th>Status</th></tr></thead>
-                <tbody>
-                  <tr><td>Sample Hotel A</td><td>Hotel</td><td>Wi-Fi</td><td>2 cars</td><td><span class="st st-ok">Active</span></td></tr>
-                  <tr><td>Sample Hospital B</td><td>Hospital</td><td>LTE</td><td>4 cars</td><td><span class="st st-ok">Active</span></td></tr>
-                  <tr><td>Sample Hotel C</td><td>Hotel</td><td>Wi-Fi</td><td>1 car</td><td><span class="st st-warn">Open case</span></td></tr>
-                  <tr><td>Sample Hospital D</td><td>Hospital</td><td>Wi-Fi</td><td>3 cars</td><td><span class="st st-ok">Active</span></td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <figcaption>Sample data. Real site details stay internal.</figcaption>
+          <video class="demo" controls preload="none" playsinline poster="assets/video/04-site-masterlist.jpg" aria-label="Demo video of a rebuilt site dashboard: Ctrl+K search, a sample site’s network and elevator details, and the change log.">
+            <source src="assets/video/04-site-masterlist.mp4" type="video/mp4">
+            <track kind="captions" src="assets/video/04-site-masterlist.vtt" srclang="en" label="English">
+          </video>
+          <figcaption>Demo, 23 seconds. Rebuilt with sample data. Real site details stay internal.</figcaption>
         </figure>
 
         <dl class="project-facts">
@@ -316,7 +280,7 @@
       </article>
 
       <!-- 05 TRAINING -->
-      <article class="project project-text reveal" aria-labelledby="p6-title">
+      <article class="project flip reveal" aria-labelledby="p6-title">
         <div class="project-intro">
           <p class="project-num" aria-hidden="true">05</p>
           <h3 id="p6-title">Teaching the night shift new software</h3>
@@ -325,6 +289,14 @@
             I’m building training they can follow on their own.
           </p>
         </div>
+
+        <figure class="shot">
+          <video class="demo" controls preload="none" playsinline poster="assets/video/05-night-shift-training.jpg" aria-label="Demo video of the training I’m building: a walkthrough deck, the draft lid latch module, and the practice console with senior sign-off.">
+            <source src="assets/video/05-night-shift-training.mp4" type="video/mp4">
+            <track kind="captions" src="assets/video/05-night-shift-training.vtt" srclang="en" label="English">
+          </video>
+          <figcaption>Demo, 24 seconds. Work in progress, sample data.</figcaption>
+        </figure>
 
         <dl class="project-facts">
           <div>
